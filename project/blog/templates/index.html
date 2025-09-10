@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>About User</h1>
+    <form method="post" action="user/">
+        {% csrf_token %}
+        <h2>Name:</h2>
+        <p><input name="InpName"></p>
+        <h2>Date:</h2>
+        <input type="date" name="InpDate">
+        <h2>User Email</h2>
+        <p><input name="InpEmail" type="email"></p>
+        <input type="submit" name="btn" value="Отправить"><br>
+    </form><br>
+    <form method="post" action="student/">
+        {% csrf_token %}
+        <input type="text" name="stud"><br><br>
+        <input type="text" name="stud"><br><br>
+        <input type="text" name="stud"><br><br>
+        <input type="submit" value="Отправить">
+    </form>
+
+    <form method="post" action="pavel/">
+        {% csrf_token %}
+        <h2>Ученик Имя:</h2>
+        <input type="text" name="InpName1">
+        <h2>Лет:</h2>
+        <input type="number" name="InpAge">
+        <h2>Курсы</h2>
+        <input type="text" name="InpCource">
+        <input type="submit">
+    </form>
+</body>
+</html>
